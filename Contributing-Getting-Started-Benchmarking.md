@@ -4,6 +4,8 @@ If you're interested in __development__ please visit the
 
 You will need three computers (or virtual machines) networked together to fill the three benchmark roles of database server, load generation server, and web framework server.
 
+**Reminder**: If you're setting up the infrastructures for the benchmarking using cloud services, the 3 computers / virtual machines should be connected via private network and any public access should be restricted (or only open necessary ports for admin use, such as SSH and only via key-based authentication) to ensure the accuracy of the benchmarking results as well as your own network security.
+
 # Linux Server Setup
 
 When setting up a Linux server for benchmarking, you can follow the same steps as [setting up a Linux development environment](./Installation-Guide).
