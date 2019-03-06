@@ -26,7 +26,7 @@ _Note: Hardware details used for the various rounds can be found on the [results
 
 #### All 3 machines: tfb-app-vm, tfb-data-vm, tfb-load-vm
   
-  * Standard D3 v2 (4 vcpus, 14 GB memory) [details](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sizes-general#dv2-series)
+  * [Standard D3 v2 (4 vcpus, 14 GB memory)](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sizes-general#dv2-series)
 
 _More information coming soon..._
 
