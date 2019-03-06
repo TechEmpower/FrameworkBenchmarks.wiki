@@ -2,7 +2,7 @@ We invite fans of frameworks, and especially authors or maintainers of framework
 
 This project is evolving and we will periodically add new test types. As new test types are added, we encourage but do not require contributors of previous implementations to implement tests for the new test types. Wholly new test implementations are also encouraged to include all test types but are not required to do so. If you have limited time, we recommend you start with the easiest test types (1, 2, 3, and 6) and then continue beyond those as time permits.
 
-#Test Types
+# Test Types
 
 Each test type has their own requirements and specifications. Visit their sections for more details and complete requirements.
 
@@ -14,7 +14,7 @@ Each test type has their own requirements and specifications. Visit their sectio
 6. [__Plaintext__](#plaintext): An exercise of the request-routing fundamentals only, designed to demonstrate the capacity of high-performance platforms in particular. Requests will be sent using HTTP pipelining. The response payload is still small, meaning good performance is still necessary in order to saturate the gigabit Ethernet of the test environment.
 7. [__Caching__](#caching-work-in-progress): Exercises the platform or framework's in-memory caching of information sourced from a database.  For implementation simplicity, the requirements are very similar to the multiple database query test ([Test #3](#multiple-database-queries)), but use a separate database table and are fairly generous/forgiving, allowing for each platform or framework's best practices to be applied.
 
-#General Test Requirements
+# General Test Requirements
 
 The following requirements apply to all test types below.
 
@@ -22,13 +22,13 @@ The following requirements apply to all test types below.
 2. All test implementations __must disable all disk logging__. For many reasons, we expect all tests will run without writing logs to disk. Most importantly, the volume of requests is sufficiently high to fill up disks even with only a single line written to disk per request. Please disable all forms of disk logging. We recommend but do not require disabling console logging as well.
 3. Specific characters and character case matter. Assume the client consuming your service's JSON responses will be using a case-sensitive language such as JavaScript. In other words, if a test specifies that a map's key is id, use id. Do not use Id or ID. This strictness is required not only because it's sensible but also because our automated validation checks are picky.
 
-#Specific Test Requirements
+# Specific Test Requirements
 
-1. ##JSON Serialization
+1. ## JSON Serialization
 
     The __JSON Serialization__ test exercises the framework fundamentals including keep-alive support, request routing, request header parsing, object instantiation, JSON serialization, response header generation, and request count throughput.
 
-    ###Requirements
+    ### Requirements
 
     In addition to the requirements listed below, please note the [general requirements](#general-test-requirements) that apply to all implemented tests.
 
@@ -46,7 +46,7 @@ The following requirements apply to all test types below.
     12. The request handler will be exercised at concurrency levels ranging from 16 to 512.
     13. The request handler will be exercised using GET requests.
 
-    ###Example request
+    ### Example request
 
         GET /json HTTP/1.1
         Host: server
@@ -56,7 +56,7 @@ The following requirements apply to all test types below.
         Accept-Language: en-US,en;q=0.5
         Connection: keep-alive
 
-    ###Example response
+    ### Example response
 
         HTTP/1.1 200 OK
         Content-Type: application/json; charset=UTF-8
@@ -66,11 +66,11 @@ The following requirements apply to all test types below.
         
         {"message":"Hello, World!"}
 
-2. ##Single Database Query
+2. ## Single Database Query
 
     The __Single Database Query__ test exercises the framework's object-relational mapper (ORM), random number generator, database driver, and database connection pool.
 
-    ###Requirements
+    ### Requirements
 
     In addition to the requirements listed below, please note the [general requirements](#general-test-requirements) that apply to all implemented tests.
 
@@ -93,7 +93,7 @@ The following requirements apply to all test types below.
     17. The request handler will be exercised at concurrency levels ranging from 16 to 512.
     18. The request handler will be exercised using GET requests.
 
-    ###Example request
+    ### Example request
     
         GET /db HTTP/1.1
         Host: server
@@ -103,7 +103,7 @@ The following requirements apply to all test types below.
         Accept-Language: en-US,en;q=0.5
         Connection: keep-alive
 
-    ###Example response
+    ### Example response
 
         HTTP/1.1 200 OK
         Content-Length: 32
@@ -113,11 +113,11 @@ The following requirements apply to all test types below.
         
         {"id":3217,"randomNumber":2149}
 
-3. ##Multiple Database Queries 
+3. ## Multiple Database Queries 
 
     The __Multiple Database Queries__ test is a variation of [Test #2](#single-database-query) and also uses the __World__ table. Multiple rows are fetched to more dramatically punish the database driver and connection pool. At the highest queries-per-request tested (20), this test demonstrates all frameworks' convergence toward zero requests-per-second as database activity increases.
 
-    ###Requirements
+    ### Requirements
 
     In addition to the requirements listed below, please note the [general requirements](#general-test-requirements) that apply to all implemented tests.
 
@@ -141,7 +141,7 @@ The following requirements apply to all test types below.
     18. The request handler will be exercised with query counts of 1, 5, 10, 15, and 20.
     19. The request handler will be exercised using GET requests.
 
-    ###Example request
+    ### Example request
 
         GET /queries?queries=10 HTTP/1.1
         Host: server
@@ -151,7 +151,7 @@ The following requirements apply to all test types below.
         Accept-Language: en-US,en;q=0.5
         Connection: keep-alive
 
-    ###Example response
+    ### Example response
 
         HTTP/1.1 200 OK
         Content-Length: 315
@@ -161,11 +161,11 @@ The following requirements apply to all test types below.
         
         [{"id":4174,"randomNumber":331},{"id":51,"randomNumber":6544},{"id":4462,"randomNumber":952},{"id":2221,"randomNumber":532},{"id":9276,"randomNumber":3097},{"id":3056,"randomNumber":7293},{"id":6964,"randomNumber":620},{"id":675,"randomNumber":6601},{"id":8414,"randomNumber":6569},{"id":2753,"randomNumber":4065}]
 
-4. ##Fortunes
+4. ## Fortunes
 
     The __Fortunes__ test exercises the ORM, database connectivity, dynamic-size collections, sorting, server-side templates, XSS countermeasures, and character encoding.
 
-    ###Requirements
+    ### Requirements
 
     In addition to the requirements listed below, please note the [general requirements](#general-test-requirements) that apply to all implemented tests.
 
@@ -197,7 +197,7 @@ The following requirements apply to all test types below.
     26. The request handler will be exercised at concurrency levels ranging from 16 to 512.
     27. The request handler will be exercised using GET requests.
 
-    ###Example request
+    ### Example request
 
         GET /fortunes HTTP/1.1
         Host: server
@@ -207,7 +207,7 @@ The following requirements apply to all test types below.
         Accept-Language: en-US,en;q=0.5    
         Connection: keep-alive
 
-    ###Example response
+    ### Example response
 
         HTTP/1.1 200 OK
         Content-Length: 1196
@@ -217,7 +217,7 @@ The following requirements apply to all test types below.
 
         <!DOCTYPE html><html><head><title>Fortunes</title></head><body><table><tr><th>id</th><th>message</th></tr><tr><td>11</td><td>&lt;script&gt;alert(&quot;This should not be displayed in a browser alert box.&quot;);&lt;/script&gt;</td></tr><tr><td>4</td><td>A bad random number generator: 1, 1, 1, 1, 1, 4.33e+67, 1, 1, 1</td></tr><tr><td>5</td><td>A computer program does what you tell it to do, not what you want it to do.</td></tr><tr><td>2</td><td>A computer scientist is someone who fixes things that aren&apos;t broken.</td></tr><tr><td>8</td><td>A list is only as strong as its weakest link. — Donald Knuth</td></tr><tr><td>0</td><td>Additional fortune added at request time.</td></tr><tr><td>3</td><td>After enough decimal places, nobody gives a damn.</td></tr><tr><td>7</td><td>Any program that runs right is obsolete.</td></tr><tr><td>10</td><td>Computers make very fast, very accurate mistakes.</td></tr><tr><td>6</td><td>Emacs is a nice operating system, but I prefer UNIX. — Tom Christaensen</td></tr><tr><td>9</td><td>Feature: A bug with seniority.</td></tr><tr><td>1</td><td>fortune: No such file or directory</td></tr><tr><td>12</td><td>??????????????</td></tr></table></body></html>
 
-    ###Minimum template
+    ### Minimum template
 
     Along with the example response above, the following [Mustache](http://mustache.github.io/) template illustrates the minimum requirements for the server-side template. White-space can be optionally eliminated.
 
@@ -234,11 +234,11 @@ The following requirements apply to all test types below.
         </body>
         </html>
 
-5. ##Database Updates
+5. ## Database Updates
 
     The __Database Updates__ test is a variation of [Test #3](#multiple-database-queries) that exercises the ORM's persistence of objects and the database driver's performance at running `UPDATE` statements or similar. The spirit of this test is to exercise a variable number of read-then-write style database operations.
 
-    ###Requirements
+    ### Requirements
 
     In addition to the requirements listed below, please note the [general requirements](#general-test-requirements) that apply to all implemented tests.
 
@@ -268,7 +268,7 @@ The following requirements apply to all test types below.
     24. The request handler will be exercised with query counts of 1, 5, 10, 15, and 20.
     25. The request handler will be exercised using GET requests.
 
-    ###Example request
+    ### Example request
 
         GET /updates?queries=10 HTTP/1.1
         Host: server
@@ -278,7 +278,7 @@ The following requirements apply to all test types below.
         Accept-Language: en-US,en;q=0.5
         Connection: keep-alive
 
-    ###Example response
+    ### Example response
 
         HTTP/1.1 200 OK
         Content-Length: 315
@@ -292,7 +292,7 @@ The following requirements apply to all test types below.
 
     The __Plaintext__ test is an exercise of the request-routing fundamentals only, designed to demonstrate the capacity of high-performance platforms in particular. Requests will be sent using HTTP pipelining. The response payload is still small, meaning good performance is still necessary in order to saturate the gigabit Ethernet of the test environment.
 
-    ###Requirements
+    ### Requirements
 
     In addition to the requirements listed below, please note the [general requirements](#general-test-requirements) that apply to all implemented tests.
 
@@ -309,7 +309,7 @@ The following requirements apply to all test types below.
     11. The request handler will be exercised at 256, 1024, 4096, and 16,384 concurrency.
     12. The request handler will be exercised using GET requests.
 
-    ###Example request
+    ### Example request
 
         GET /plaintext HTTP/1.1
         Host: server
@@ -319,7 +319,7 @@ The following requirements apply to all test types below.
         Accept-Language: en-US,en;q=0.5
         Connection: keep-alive
 
-    ###Example response
+    ### Example response
 
         HTTP/1.1 200 OK
         Content-Length: 15
@@ -329,13 +329,13 @@ The following requirements apply to all test types below.
         
         Hello, World!
 
-7. ##Caching (Work in progress)
+7. ## Caching (Work in progress)
 
     The __Caching__ test exercises the preferred in-memory or separate-process caching technology for the platform or framework.  For implementation simplicity, the requirements are very similar to the multiple database-query test [Test #3](#multiple-database-queries), but use a separate database table.  The requirements are quite generous, affording each framework fairly broad freedom to meet the requirements in the manner that best represents the canonical non-distributed caching approach for the framework.  (Note: a distributed caching test type could be added later.)
     
     This test type is a work-in-progress and may evolve in ways that break implementations.  Early implementations are acceptable but not yet encouraged.
 
-    ###Requirements
+    ### Requirements
 
     In addition to the requirements listed below, please note the [general requirements](#general-test-requirements) that apply to all implemented tests.  Also see [Test #3](#multiple-database-queries) since this test type mimics that quite closely, and has identical inputs and outputs from the perspective of the HTTP client.
 
@@ -364,7 +364,7 @@ The following requirements apply to all test types below.
     18. The request handler will be exercised with `counts` of 1, 10, 20, 50, and 100.  Note that these are higher than the counts used in [Test #3](#multiple-database-queries).
     19. The request handler will be exercised using GET requests.
 
-    ###Example request
+    ### Example request
 
         GET /cached-worlds?count=10 HTTP/1.1
         Host: server
@@ -374,7 +374,7 @@ The following requirements apply to all test types below.
         Accept-Language: en-US,en;q=0.5
         Connection: keep-alive
 
-    ###Example response
+    ### Example response
 
         HTTP/1.1 200 OK
         Content-Length: 315
