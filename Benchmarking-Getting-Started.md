@@ -8,7 +8,8 @@ You will need three computers (or virtual machines) networked together to fill t
 # Network Security
 
 Make sure to secure the 3 computers / virtual machines to ensure the accuracy of the benchmarking results and your own network security.
-* Disable password-based SSH if possible and only use key-based authentication.
+* Disable password-based SSH and only use key-based authentication.
+* Set up a private network amongst the machines and have them communicate with each other only via the private networking interfaces.
 * Set up firewalls on all your machines (on the cloud service or on the machines themselves) to restrict any public access and only open necessary ports (e.g. only SSH port).
 
 # Linux Server Setup
