@@ -1,11 +1,12 @@
-#Simulating Production Environments
+# Simulating Production Environments
+
 For this project, we aimed to configure every framework according to the best practices for production deployments gleaned from documentation and popular community opinion. The goal is approximating a sensible production deployment as accurately as possible. We also want this project to be as transparent as possible, which is why we have posted our test suites on [GitHub](https://github.com/TechEmpower/FrameworkBenchmarks/).
 
-#Environment Details
+# Environment Details
 
 For language and framework specific details, view their README within their respective [directory](https://github.com/TechEmpower/FrameworkBenchmarks/tree/master/frameworks).
 
-##Hardware
+## Hardware
 
 ### Citrine (Self-hosted)
   
@@ -18,8 +19,8 @@ For language and framework specific details, view their README within their resp
   
 _Note: Hardware details used for the various rounds can be found on the [results website](https://www.techempower.com/benchmarks/#section=environment&hw=ph&test=fortune)_
 
-##Operating Systems
+## Operating Systems
 * [Ubuntu Linux](http://www.ubuntu.com/desktop) 16.04 64-bit
 
-##Load simulator
+## Load simulator
 * [Wrk](https://github.com/wg/wrk)
