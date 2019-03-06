@@ -13,7 +13,7 @@
    - [Add Framework or Tests](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-How-To-Add-Frameworks-or-Tests)
    - [Testing and Debugging](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-Testing-and-Debugging)
    - [Readme Formats](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-Readme-Formats)
- - Bencmarking
+ - Benchmarking
    - [Getting Started](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Benchmarking-Getting-Started)
  - Codebase
    - [Codebase Overview](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Codebase-Overview)
