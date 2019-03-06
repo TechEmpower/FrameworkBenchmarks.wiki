@@ -10,6 +10,7 @@ For language and framework specific details, view their README within their resp
 
 ### Citrine (Self-hosted)
   
+  * `BENCHMARK_ENV=Citrine`
   * Switched 10-gigabit ethernet
 
 #### All 3 machines: tfb-server, tfb-database, tfb-client
@@ -18,6 +19,12 @@ For language and framework specific details, view their README within their resp
   * 32GB RAM
   
 _Note: Hardware details used for the various rounds can be found on the [results website](https://www.techempower.com/benchmarks/#section=environment&hw=ph&test=fortune)_
+
+### Azure
+
+  * `BENCHMARK_ENV=Azure`
+
+_More information coming soon..._
 
 ## Operating Systems
 * [Ubuntu Linux](http://www.ubuntu.com/desktop) 16.04 64-bit

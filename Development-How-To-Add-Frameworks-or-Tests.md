@@ -33,3 +33,24 @@ language.
     * Travis CI will test the framework when a pull request is opened. _Tip: Setup your own [Travis CI](https://travis-ci.org) account and know the outcome of the tests before you submit a merge request. See [Travis CI Tips and Tricks](./Travis-CI#tricks-and-tips-for-travis-ci) for more details._
 * When all tests are passing, submit a pull request following the 
 [pull request procedure](./Development-Contributing-Guide#github-pull-request-procedure).
+
+### Tuning By Environment
+
+Our official round results come from two different [environments](./Project-Information-Environment). If you'd like to
+tune your tests based on those environments, you can make use of the `BENCHMARK_ENV` environment variable. To do that,
+add the following line to your test's dockerfile:
+
+```
+ARG BENCHMARK_ENV
+```
+
+Then you'll have access to the `$BENCHMARK_ENV` variable throughout your dockerfile and scripts. See the [environments](./Project-Information-Environment)
+section for the values of that variable on each environment.
+
+To change this value during local testing, use the `--results-environment` flag.
+
+Example:
+
+```
+tfb --test gemini --results-environment Local
+```
