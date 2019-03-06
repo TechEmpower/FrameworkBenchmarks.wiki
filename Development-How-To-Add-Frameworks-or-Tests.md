@@ -19,17 +19,17 @@ these steps:
 (we'd be even happier with six completed tests). When creating a database test, 
 use the table/collection `hello_world`. Our database setup scripts are stored 
 inside the `config/` folder if you need to see the database schema.
-* Add/Update a [README](Readme-Formats#language-readmes) for your 
+* Add/Update a [README](./Development-Readme-Formats#language-readmes) for your 
 framework.
-* Add/Update a [README](Readme-Formats#framework-readmes) for your
+* Add/Update a [README](./Development-Readme-Formats#framework-readmes) for your
 language.
 
 ### Additional Information
 
 * Make sure that *any* packages/dependencies you are using or any git source repositories you are pulling in are locked down to specific version numbers or releases.
 * Add an entry for the framework test directory in `.travis.yml` if the framework is new to the benchmarks.
-* [Test your framework](Testing-and-Debugging) appropriately.
+* [Test your framework](./Development-Testing-and-Debugging) appropriately.
     * Ensure the framework tests implemented pass in your local environment.
     * Travis CI will test the framework when a pull request is opened. _Tip: Setup your own [Travis CI](https://travis-ci.org) account and know the outcome of the tests before you submit a merge request. See [Travis CI Tips and Tricks](./Travis-CI#tricks-and-tips-for-travis-ci) for more details._
 * When all tests are passing, submit a pull request following the 
-[pull request procedure](Contributing-Guide#github-pull-request-procedure).
+[pull request procedure](./Development-Contributing-Guide#github-pull-request-procedure).
