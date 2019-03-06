@@ -12,7 +12,7 @@
 |preview|A capture of data from a run used by project participants to sanity-check prior to an official round.|
 |round|A posting of "official" results on this web site. This is mostly for ease of consumption by readers and good-spirited and healthy competitive bragging rights. For in-depth analysis, we encourage you to examine the source code and run the tests on your own hardware.|
 
-#Server Roles
+# Server Roles
 
 When running the benchmark suite, we use three server roles.  These roles can be fulfilled by three distinct computers (physical hardware), three virtual machines, by a single computer acting in all three roles simultaneously, or any other blend.
 
