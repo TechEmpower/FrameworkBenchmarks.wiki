@@ -1,4 +1,4 @@
-#Welcome to TechEmpower Framework Benchmarks (TFB) Documentation
+# Welcome to TechEmpower Framework Benchmarks (TFB) Documentation
 
 ![TechEmpower Logo](img/te-logo-black-200.png)
 
