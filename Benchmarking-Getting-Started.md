@@ -1,4 +1,5 @@
-	This is the getting started guide for __benchmarking__. 
+This is the getting started guide for __benchmarking__. 
+
 If you're interested in __development__ please visit the 
 [getting started guide for development](./Getting-Started-).
 
