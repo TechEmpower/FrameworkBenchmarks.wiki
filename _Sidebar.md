@@ -1,7 +1,7 @@
  - [Home](https://github.com/TechEmpower/FrameworkBenchmarks/wiki)
  - Project Information
    - [Basic Concepts](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Basic-Concepts)
-   - [Framework Tests](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Framework-Tests)
+   - [Framework Tests](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Framework-Tests-Overview)
    - [Environment](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Environment)
    - [Travis-CI](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Travis-CI)
    - [Expected Questions](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Expected-Questions)
