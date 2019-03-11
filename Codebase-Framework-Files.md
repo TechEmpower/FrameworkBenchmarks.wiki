@@ -80,6 +80,7 @@ or call the other test with `tfb --mode verify --test compojure-raw`.
   * `database (metadata):` `MySQL`, `Postgres`, `MongoDB`, `Cassandra`, `Elasticsearch`, `Redis`, `SQLite`, `SQLServer`, or `None`
   * `framework (metadata):` name of the framework (only used to display information on the results site)
   * `language (metadata):` name of the language
+  * `flavor (metadata):` used to denote a language version or interpreter different from the standard (eg. pypy)
   * `orm (metadata):` `Full`, `Micro`, or `Raw`
   * `platform (metadata):` name of the platform
   * `webserver (metadata):` name of the web-server (also referred to as the "front-end server")
