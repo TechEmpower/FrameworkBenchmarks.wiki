@@ -25,6 +25,9 @@ request will be verifed as normal.
 different concepts and frameworks, and it can really help to read the documentation and 
 READMEs, such as this one, the ones inside specific language directories, and the
 ones inside specific framework directories.
+* __Related Source Code Only__: Don't include files that aren't required for the benchmarks.
+This may include functional tests, scripts that aren't related, unused boilerplate, or local
+development configs unrelated to TFB's environments.
 * __Use Docker__: We recommend that you use Docker instead of a
 virtual machine. This is even better than relying on the Travis-CI verification, 
 and you are strongly encouraged to use this. See the 
