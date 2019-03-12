@@ -13,8 +13,8 @@ This will walk you through the scaffolding process. You will still need to follo
 When adding a new framework or new test to an existing framework, please follow 
 these steps:
 
-* Add/Update a [test docker file](./Contributing-Getting-Started-Framework-Files#test-docker-file).
-* Add/Update a [benchmark_config.json](./Contributing-Getting-Started-Framework-Files#test-docker-file#benchmark-config-file).
+* Add/Update a [test docker file](./Codebase-Framework-Files#test-docker-file).
+* Add/Update a [benchmark_config.json](./Codebase-Framework-Files#test-docker-file#benchmark-config-file).
 * Implement at least one [test](./Project-Framework-Tests-Overview#test-types) 
 (we'd be even happier with six completed tests). When creating a database test, 
 use the table/collection `hello_world`. Our database setup scripts are stored 

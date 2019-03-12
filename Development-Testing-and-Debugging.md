@@ -56,7 +56,7 @@ permutation to your `benchmark_config.json` file for the Windows test.  When
 the benchmark script runs on Linux, it skips tests where `os` is 
 `Windows` and vice versa.
 * Add the necessary tweaks to your 
-[setup file](./Contributing-Getting-Started-Framework-Files) to start and stop on 
+[setup file](./Codebase-Framework-Files) to start and stop on 
 the new operating system.
 * Test on Windows and Linux to make sure everything works as expected.
 

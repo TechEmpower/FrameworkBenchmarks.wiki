@@ -118,7 +118,7 @@ This directory contains files that implement or support the benchmark feature:
 * `framework_test.py`: Methods to run a framework's tests. Called by `benchmarker.py`.
 
 These files are not meant for you to run directly. For instructions on running the 
-benchmark, please refer to the [benchmarking section](./Contributing-Getting-Started-Benchmarking).
+benchmark, please refer to the [benchmarking section](./Codebase-Benchmarking).
 
 #### continuous/
 

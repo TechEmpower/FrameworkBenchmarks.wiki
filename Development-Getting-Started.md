@@ -1,4 +1,4 @@
-This is the getting started guide for __development__. If you're interested in __benchmarking__ please visit the [getting started guide for benchmarking](./Contributing-Getting-Started-Benchmarking).
+This is the getting started guide for __development__. If you're interested in __benchmarking__ please visit the [getting started guide for benchmarking](./Codebase-Benchmarking).
 
 1. __Get TFB__
     * [Fork](https://help.github.com/articles/fork-a-repo/) the [TFB project](https://github.com/TechEmpower/FrameworkBenchmarks/) to your own repository.

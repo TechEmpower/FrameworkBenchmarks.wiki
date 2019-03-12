@@ -10,9 +10,11 @@ specific and unique to each framework.
 
 # Benchmark Config File
 
-The `benchmark_config.json` file is used by our scripts to identify available tests - it should exist at the root of the framework directory.
+The `benchmark_config.json` file is used by our scripts to identify available
+tests - it should exist at the root of the framework directory.
 
-Here is an example `benchmark_config.json` from the `Compojure` framework. There are two different tests listed for the `Compojure` framework.
+Here is an example `benchmark_config.json` from the `Compojure` framework.
+There are two different tests listed for the `Compojure` framework.
 
     {
       "framework": "compojure",
@@ -67,7 +69,10 @@ Here is an example `benchmark_config.json` from the `Compojure` framework. There
 * `framework:` Specifies the framework name, which is used when the tests are run and within TFB. 
 This allows you to call the default test with `tfb --mode verify --test compojure`, 
 or call the other test with `tfb --mode verify --test compojure-raw`.
-* `tests:` A list of tests that can be run for this framework. In many cases, this contains a single element for the "default" test, but additional tests can be specified.  Each test name must be unique when concatenated with the framework name. Each test will be run separately in our Rounds, so it is to your benefit to provide multiple variations in case one works better in some cases.
+* `tests:` A list of tests that can be run for this framework. In many cases, this contains
+a single element for the "default" test, but additional tests can be specified.  Each test
+name must be unique when concatenated with the framework name. Each test will be run separately in our
+Rounds, so it is to your benefit to provide multiple variations in case one works better in some cases.
 
   * `dockerfile (optional):` Specify the name of the dockerfile this test will use. The default is `test-name.dockerfile`
   * `docker_cmd (optional):` Allows you to override the CMD provided in the dockerfile for this test.
@@ -96,8 +101,36 @@ The [requirements section](./Project-Framework-Tests-Overview#requirements) expl
 
 # Test Docker File
 
-In order to install the necessary components for each framework test, a dockerfile named after that test is required. Looking at the `benchmark_config.json` for `compojure` above, a dockerfile for the default test would be called `compojure.dockerfile` and exist at the root level (in this case `frameworks/Clojure/compojure/compojure.dockerfile`.) All frameworks must have a default test with a corresponding dockerfile. The next entry requires a dockerfile named `compojure-raw.dockerfile`.
+In order to install the necessary components for each framework test, a dockerfile named
+after that test is required. Looking at the `benchmark_config.json` for `compojure` above,
+a dockerfile for the default test would be called `compojure.dockerfile` and exist at the
+root level (in this case `frameworks/Clojure/compojure/compojure.dockerfile`.) All 
+frameworks must have a default test with a corresponding dockerfile. The next entry
+requires a dockerfile named `compojure-raw.dockerfile`.
 
-Each tests' dockerfile should be considered independently. The idea is that a single dockerfile should be a complete install of the framework and run the server in the foreground. If the installation process is the same between two tests, it is encouraged that the code between the two dockerfiles looks the same. Docker will make use of its internal caching system such that the second test will build much faster. 
+Each tests' dockerfile should be considered independently. The idea is that a single 
+dockerfile should be a complete install of the framework and run the server in the foreground.
+If the installation process is the same between two tests, it is encouraged that the code
+between the two dockerfiles looks the same and be in the same order. Docker will make use of
+its internal caching system such that the second test will build much faster. If they're
+exactly the same with only a different command, consider the following:
 
-If you are unfamiliar with writing dockerfiles check out Docker's [documentation](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/#sort-multi-line-arguments). Also check out how other framework's build their dockerfiles in our [repo](https://github.com/TechEmpower/FrameworkBenchmarks).
+We allow you to override the default dockerfile name with the `dockerfile`
+`benchmark_config` option. This would allow you to use the same dockerfile for two tests.
+You can override the `CMD` in the dockerfile using the `docker_cmd` option.
+
+### Provided Environment Variables
+
+We provide the following `ARG`s to be consumed by your dockerfile if needed.
+
+  * `BENCHMARK_ENV`: Its value is the current benchmarking environment, like `Citrine` 
+  or `Azure`. Useful for tuning your application.
+  * `TFB_TEST_NAME`: Its value is the name of the current test. Useful if you'd like
+  to use one dockerfile and alter things at runtime based on your test name. See
+  the `nodejs` implementation for an example.
+  * `TFB_TEST_DATABASE`: Its value is the name of the database that's being used for
+  the current test. Useful to set drivers or database connection strings at runtime.
+
+If you are unfamiliar with writing dockerfiles check out
+Docker's [documentation](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/#sort-multi-line-arguments).
+Also check out how other frameworks build their dockerfiles in our [repo](https://github.com/TechEmpower/FrameworkBenchmarks).
