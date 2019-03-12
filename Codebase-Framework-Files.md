@@ -68,6 +68,9 @@ Here is an example `benchmark_config.json` from the `Compojure` framework. There
 This allows you to call the default test with `tfb --mode verify --test compojure`, 
 or call the other test with `tfb --mode verify --test compojure-raw`.
 * `tests:` A list of tests that can be run for this framework. In many cases, this contains a single element for the "default" test, but additional tests can be specified.  Each test name must be unique when concatenated with the framework name. Each test will be run separately in our Rounds, so it is to your benefit to provide multiple variations in case one works better in some cases.
+
+  * `dockerfile (optional):` Specify the name of the dockerfile this test will use. The default is `test-name.dockerfile`
+  * `docker_cmd (optional):` Allows you to override the CMD provided in the dockerfile for this test.
   * `json_url (optional):` The URI to the JSON test, typically `/json`
   * `db_url (optional):` The URI to the database test, typically `/db`
   * `query_url (optional):` The URI to the variable query test. The URI must be set up so that an integer can be applied to the end of the URI to specify the number of queries to run.  For example, `/query?queries=`(to yield `/query?queries=20`) or `/query/` (to yield `/query/20`)
