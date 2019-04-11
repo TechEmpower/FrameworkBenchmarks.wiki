@@ -85,4 +85,4 @@ example reasons to open an issue:
 [documentation page](./Home).
 
 # TFB Wiki
-* The preferred method for suggesting the implementation of a new framework or language is adding it to the [TFB Wiki - Suggested Frameworks, Languages and Features](./Suggested-Frameworks,-Languages-and-Features) Page.
+* The preferred method for suggesting the implementation of a new framework or language is adding it to the [TFB Wiki - Suggested Frameworks, Languages and Features](./Suggested-Frameworks-Languages-and-Features) Page.
