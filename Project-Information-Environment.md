@@ -26,7 +26,11 @@ _Note: Hardware details used for the various rounds can be found on the [results
 
 #### All 3 machines: tfb-app-vm, tfb-data-vm, tfb-load-vm
   
-  * [Standard D3 v2](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sizes-general#dv2-series) (4 vcpus, 14 GB memory)
+  * [Standard_D3_v2](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sizes-general#dv2-series) (4 vcpus, 14 GB memory)
+  * Default 30 GB of managed disk size (Standard HDD LRS)
+  * TFB run and Docker images both utilize the temporary storage of the Standard_D3_v2, which has 200 GB of SSD for the temporary storage
+  * The network interface for each of the 3 VMs has the accelerated networking option enabled
+  * The 3 VMs communicate via a virtual internal network
 
 _More information coming soon..._
 
