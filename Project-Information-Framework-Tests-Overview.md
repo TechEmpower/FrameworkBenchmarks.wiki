@@ -45,6 +45,7 @@ The following requirements apply to all test types below.
     11. If HTTP Keep-Alive is enabled, no maximum Keep-Alive timeout is specified by   this test.
     12. The request handler will be exercised at concurrency levels ranging from 16 to 512.
     13. The request handler will be exercised using GET requests.
+    14. The serialization to JSON must not be cached; the computational effort to serialize an object to JSON must occur within the scope of handling each request.
 
     ### Example request
 
@@ -250,7 +251,7 @@ The following requirements apply to all test types below.
     6. At least the `randomNumber` field must be read from the database result set.
     7. Each __World__ object must have its `randomNumber` field updated to a new random integer between 1 and 10000.
     8. Each __World__ object must be persisted to the database with its new `randomNumber` value.
-    9. Use of batch updates is acceptable but not required.  To be clear: batches are not permissible for selecting/reading the rows, but batches are acceptable for writing the updates.
+    9. Using bulk updates—batches of update statements or individual update statements that affect multiple rows—is acceptable but not required. To be clear: bulk reads are not permissible for selecting/reading the rows, but bulk updates are acceptable for writing the updates.
     10. Use of transactions is acceptable.
     11. All updates should be executed prior to generating the HTTP response.
     12. For raw tests (that is, tests without an ORM), each updated row must receive a unique new `randomNumber` value. It is not acceptable to change the `randomNumber` value of all rows to the same random number using an `UPDATE ... WHERE id IN (...)` clause.
