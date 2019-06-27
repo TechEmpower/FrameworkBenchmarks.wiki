@@ -10,6 +10,7 @@ In an effort to keep the issues from becoming too cluttered, the following is a 
 * [CppCMS](http://cppcms.com/wikipp/en/page/main)
 * [Pion](https://github.com/splunk/pion)
 * [Proxygen](https://github.com/facebook/proxygen)
+* [Wangle](https://github.com/facebook/wangle)
 
 ### CSharp
 * [Akka.NET](https://github.com/akkadotnet/akka.net/)
