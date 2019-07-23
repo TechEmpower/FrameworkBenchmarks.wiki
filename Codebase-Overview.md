@@ -55,7 +55,7 @@ Because the information for each language varies so much, each language
 should have its own README. This should include information like which 
 software versions are used, special instructions for adding a new 
 framework in that language, and places where you can get help specific 
-to that language. See the [Language README Formatting Guide](../Development/Readme-Formats#language-readmes) 
+to that language. See the [Language README Formatting Guide](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-Readme-Formats#language-readmes) 
 for a more detailed guide.
 
 #### Framework README.md
@@ -64,7 +64,7 @@ Because the information for each framework varies so much, each framework
 should have its own README. This should include information like which 
 software versions are used, special instructions for adding a new 
 variation in that framework, and places where you can get help specific 
-to that framework. See the [Framework README Formatting Guide](../Development/Readme-Formats#framework-readmes) 
+to that framework. See the [Framework README Formatting Guide](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-Readme-Formats#framework-readmes) 
 for a more detailed guide.
 
 #### Framework Specific Files
@@ -76,7 +76,7 @@ files that are required by the TFB suite. These are:
 * benchmark_config.json
 * [test-name].dockerfile
 
-See the section on [Framework Specific Files](Framework-Files) 
+See the section on [Framework Specific Files](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Codebase-Framework-Files) 
 for more information.
 
 #### Source Code File
