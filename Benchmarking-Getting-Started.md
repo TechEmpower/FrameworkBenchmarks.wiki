@@ -1,7 +1,7 @@
 This is the getting started guide for __benchmarking__. 
 
 If you're interested in __development__ please visit the 
-[getting started guide for development](./Getting-Started-).
+[getting started guide for development](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-Getting-Started).
 
 You will need three computers (or virtual machines) networked together to fill the three benchmark roles of database server, load generation server, and web framework server.
 
