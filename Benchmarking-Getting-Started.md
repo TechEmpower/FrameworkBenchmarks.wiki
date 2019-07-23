@@ -12,10 +12,6 @@ Make sure to secure the 3 computers / virtual machines to ensure the accuracy of
 * Set up a private network amongst the machines and have them communicate with each other only via the private networking interfaces.
 * Set up firewalls on all your machines (on the cloud service or on the machines themselves) to restrict any public access and only open necessary ports (e.g. only SSH port).
 
-# Linux Server Setup
-
-When setting up a Linux server for benchmarking, you can follow the same steps as [setting up a Linux development environment](./Installation-Guide).
-
 _Note: If testing a pull request or doing development, it is usually adequate to only use one computer. In that case, your server, client, and database IPs will be 127.0.0.1._
 
 # Benchmark Suite Deployment
