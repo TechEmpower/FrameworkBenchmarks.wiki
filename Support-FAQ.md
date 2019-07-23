@@ -1,5 +1,5 @@
 # FAQ
-__Please also see [Expected Questions](../Project-Information-Expected-Questions.md) for more questions and answers.__
+__Please also see [Expected Questions](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Expected-Questions) for more questions and answers.__
 
 1. There is synthetic routing implemented for the platforms that do not provide native routing. Should we force them to have similar routing logic to other platforms?
 
