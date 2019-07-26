@@ -82,7 +82,7 @@ example reasons to open an issue:
     * Framework/language README information out of date
 * Add any appropriate labels/milestone tags for easier identification.
 * If the issue is regarding this documentation, see the
-[documentation page](./Home).
+[documentation page](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/About-Documentation).
 
 # TFB Wiki
 * The preferred method for suggesting the implementation of a new framework or language is adding it to the [TFB Wiki - Suggested Frameworks, Languages and Features](./Suggested-Frameworks-Languages-and-Features) Page.
