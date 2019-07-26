@@ -30,7 +30,7 @@ language.
 * Add an entry for the framework test directory in `.travis.yml` if the framework is new to the benchmarks.
 * [Test your framework](./Development-Testing-and-Debugging) appropriately.
     * Ensure the framework tests implemented pass in your local environment.
-    * Travis CI will test the framework when a pull request is opened. _Tip: Setup your own [Travis CI](https://travis-ci.org) account and know the outcome of the tests before you submit a merge request. See [Travis CI Tips and Tricks](./Travis-CI#tricks-and-tips-for-travis-ci) for more details._
+    * Travis CI will test the framework when a pull request is opened. _Tip: Setup your own [Travis CI](https://travis-ci.org) account and know the outcome of the tests before you submit a merge request. See [Travis CI Tips and Tricks](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Travis-CI#tricks-and-tips-for-travis-ci) for more details._
 * When all tests are passing, submit a pull request following the 
 [pull request procedure](./Development-Contributing-Guide#github-pull-request-procedure).
 
