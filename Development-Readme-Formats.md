@@ -14,7 +14,6 @@ README as possible. Feel free to add any additional information as well.
 2. Caveats when Compared to Other Frameworks
 3. Dependency Management
 4. Adding a New {language} Framework
-    * fw_depends options for the language
     * {language} specific instructions
 5. Advice
 6. Debugging {language}
