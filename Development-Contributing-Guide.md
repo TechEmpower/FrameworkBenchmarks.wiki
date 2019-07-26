@@ -31,7 +31,7 @@ development configs unrelated to TFB's environments.
 * __Use Docker__: We recommend that you use Docker instead of a
 virtual machine. This is even better than relying on the Travis-CI verification, 
 and you are strongly encouraged to use this. See the 
-[installation guide](./Home) for specifics. Our [Vagrant scripts](./Installation-Guide#quick-start-guide-vagrant) can set up a VM for you
+[installation guide](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-Installation-Guide) for specifics. Our [Vagrant scripts](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-Installation-Guide#quick-start-guide-vagrant) can set up a VM for you
 if Docker is not an option.
 
 # Github Pull Request Procedure
