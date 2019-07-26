@@ -37,8 +37,8 @@ if Docker is not an option.
 # Github Pull Request Procedure
 
 If you'd like to submit a pull request for this documentation, see the
-[about documentation page](./Home). Otherwise, follow the steps
-below.
+[about documentation page](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/About-Documentation).
+Otherwise, follow the steps below.
 
 1. The branch that your branch will need to be based off of depends on the
 purpose of the pull request.
