@@ -67,7 +67,7 @@ button, and enabling Travis-CI for your fork. If you're submitting a new
 framework, be sure to add it to the `travis.yml` file in the root of the
 project. When your development is done and your changes pass the Travis-CI 
 verification, submit a pull request with confidence that it can be merged 
-quickly. [Read more about TFB and Travis-CI](./Travis-CI).
+quickly. [Read more about TFB and Travis-CI](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Travis-CI).
 
 ### Important Note About Travis-CI
 
