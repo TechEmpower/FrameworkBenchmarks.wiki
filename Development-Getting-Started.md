@@ -1,4 +1,4 @@
-This is the getting started guide for __development__. If you're interested in __benchmarking__ please visit the [getting started guide for benchmarking](./Codebase-Benchmarking).
+This is the getting started guide for __development__. If you're interested in __benchmarking__ please visit the [getting started guide for benchmarking](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Benchmarking-Getting-Started).
 
 1. __Get TFB__
     * [Fork](https://help.github.com/articles/fork-a-repo/) the [TFB project](https://github.com/TechEmpower/FrameworkBenchmarks/) to your own repository.
@@ -8,7 +8,7 @@ This is the getting started guide for __development__. If you're interested in _
     * Get started quickly and [set up your development environment with vagrant](Development-Installation-Guide#quick-start-guide-vagrant), or
     * [Click here for the guide to get your development environment set up.](Development-Installation-Guide) *Note: We provide scripts for configuring a Linux development environment using either Virtualbox or Amazon EC2, and are actively searching for help adding Windows.*
 3. __Enable Travis-CI__
-    * [Enable Travis-CI](Testing-and-Debugging#travis-ci) on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](./Project-Framework-Tests-Overview#requirements)).
+    * [Enable Travis-CI](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Travis-CI) on your project fork, so that any commits you send to Github are automatically verified for correctness (e.g. meeting all [benchmark requirements](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Framework-Tests-Overview#general-test-requirements)).
 4. __Run a Test__
     * `tfb --mode verify --test ${your-test-here}` - to verify that your test works.
     * `tfb --mode debug --test ${your-test-here}` - will just spin up your server, allowing you time to debug the endpoints.
