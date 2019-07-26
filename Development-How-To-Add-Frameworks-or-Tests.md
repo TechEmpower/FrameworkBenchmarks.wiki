@@ -15,7 +15,7 @@ these steps:
 
 * Add/Update a [test docker file](./Codebase-Framework-Files#test-docker-file).
 * Add/Update a [benchmark_config.json](./Codebase-Framework-Files#test-docker-file#benchmark-config-file).
-* Implement at least one [test](./Project-Framework-Tests-Overview#test-types) 
+* Implement at least one [test](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Framework-Tests-Overview#test-types) 
 (we'd be even happier with six completed tests). When creating a database test, 
 use the table/collection `hello_world`. Our database setup scripts are stored 
 inside the `config/` folder if you need to see the database schema.
