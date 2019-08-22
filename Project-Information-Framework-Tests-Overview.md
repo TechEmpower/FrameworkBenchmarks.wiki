@@ -18,9 +18,14 @@ Each test type has their own requirements and specifications. Visit their sectio
 
 The following requirements apply to all test types below.
 
-1. All test implementations __should be production-grade__. The particulars of this will vary by framework and platform, but the general sentiment is that the code and configuration should be suitable for a production deployment. The word should is used here because production-grade is our goal, but we don't want this to be a roadblock. If you're submitting a new test and uncertain whether your code is production-grade, submit it anyway and then solicit input from other subject-matter experts.
-2. All test implementations __must disable all disk logging__. For many reasons, we expect all tests will run without writing logs to disk. Most importantly, the volume of requests is sufficiently high to fill up disks even with only a single line written to disk per request. Please disable all forms of disk logging. We recommend but do not require disabling console logging as well.
-3. Specific characters and character case matter. Assume the client consuming your service's JSON responses will be using a case-sensitive language such as JavaScript. In other words, if a test specifies that a map's key is id, use id. Do not use Id or ID. This strictness is required not only because it's sensible but also because our automated validation checks are picky.
+1. All test implementations **should be production-grade**. The particulars of this will vary by framework and platform, but the general sentiment is that the code and configuration _should_ be suitable for a production deployment. The word should is used here because production-grade is our goal, but we don't want this to be a roadblock. If you're submitting a new test and uncertain whether your code is production-grade, submit it anyway and then solicit input from other subject-matter experts.
+2. This project intends to measure performance of production-grade deployments of real-world web application frameworks and platforms. All implementations are expected (but not required) to be based on robust implementations of the HTTP protocol. Implementations that are not based on a realistic HTTP implementation will be marked as Stripped. Rather than stipulate a rigid specification of HTTP requirements, we defer to common sense: the implementation should provide a viable subset of HTTP to reasonably unbiased outsiders familiar with HTTP.
+3. All test implementations **must disable all disk logging**. For many reasons, we expect all tests will run without writing logs to disk. Most importantly, the volume of requests is sufficiently high to fill up disks even with only a single line written to disk per request. Please disable all forms of disk logging. We recommend but do not require disabling console logging as well.
+4. Specific characters and character case matter. Assume the client consuming your service's JSON responses will be using a case-sensitive language such as JavaScript. In other words, if a test specifies that a map's key is `id`, use `id`. Do not use `Id` or `ID`. This strictness is required not only because it's sensible but also because our automated validation checks are picky.
+5. All test types require `Server` and `Date` HTTP response headers. We expect the `Server` header to be whatever is normal for the platform or framework. If the framework does not normally provide a `Server` response header, we nevertheless require that you provide one as this roughly normalizes network load across all implementations. For Date, we expect that the rendered date be accurate. However, it does not need to be rendered from the system clock to a byte buffer for each request. Re-rendering once per second is an acceptable tactical optimization (and is an optimization baked into many frameworks).
+6. Some form of request routing is required, even if only a single test type (e.g., Plaintext) is implemented. In most cases, the framework's canonical router or a mainstream router library will be used. In some cases, it is considered normal and sufficiently production-grade to use hand-crafted minimalist routing using control structures such as if/else branching. This is acceptable where it is considered canonical for the framework.
+7. Except where noted, all database queries should be delivered to the database servers as-is and not coalesced or deduplicated at the database driver. In all cases where a database query is required, it is expected that the query will reach and execute on the database server. However, it is permissible to pipeline traffic between the application and database as a network-level optimization. That is, two or more separate queries may be delivered from the application to the database in a single transmission over the network, and likewise for query results from the database back to the application, as long as the queries themselves are executed separately on the database server and not combined into a single complex query.
+
 
 # Specific Test Requirements
 
@@ -37,7 +42,7 @@ The following requirements apply to all test types below.
     3. A JSON serializer must be used to convert the object to JSON.
     4. The response text must be `{"message":"Hello, World!"}`, but white-space variations are acceptable.
     5. The response content length should be approximately 28 bytes.
-    6. The response content type must be set to `application/json`.
+    6. The response content type must be set to `application/json`. Note that specifying the character encoding is [unnecessary for this content type](http://www.ietf.org/rfc/rfc7159.txt).
     7. The response headers must include either `Content-Length` or `Transfer-Encoding`.
     8. The response headers must include `Server` and `Date`.
     9. gzip compression is not permitted.
@@ -83,7 +88,7 @@ The following requirements apply to all test types below.
     6. The row should be converted to an object using an object-relational mapping (ORM) tool. Tests that do not use an ORM will be classified as "raw" meaning they use the platform's raw database connectivity.
     7. The object (or database row, if an ORM is not used) must be serialized to JSON.
     8. The response content length should be approximately 32 bytes.
-    9. The response content type must be set to `application/json`.
+    9. The response content type must be set to `application/json`. Note that specifying the character encoding is [unnecessary for this content type](http://www.ietf.org/rfc/rfc7159.txt).
     10. The response headers must include either Content-Length or Transfer-Encoding.
     11. The response headers must include `Server` and `Date`.
     12. Use of an in-memory cache of __World__ objects or rows by the application is not permitted.
@@ -127,10 +132,10 @@ The following requirements apply to all test types below.
     3. The `queries` parameter must be bounded to between 1 and 500. If the parameter is missing, is not an integer, or is an integer less than 1, the value should be interpreted as 1; if greater than 500, the value should be interpreted as __500__.
     4. The request handler must retrieve a set of __World__ objects, equal in count to the `queries` parameter, from the __World__ database table.
     5. Each row must be selected randomly in the same fashion as the single database query test (Test #2 above).
-    6. This test is designed to exercise multiple queries, each requiring a round-trip to the database server, and with each resulting row selected individually. It is not acceptable to use batches. It is not acceptable to execute multiple SELECTs within a single statement. It is not acceptable to retrieve all required rows using a `SELECT ... WHERE id IN (...)` clause.
+    6. This test is designed to exercise multiple queries with each resulting row selected individually. It is not acceptable to execute multiple SELECTs within a single complex query. It is not acceptable to retrieve all required rows using a `SELECT ... WHERE id IN (...)` clause. However, note General Requirement #7 which permits pipelining of network traffic between the application and database.
     7. Each __World__ object must be added to a list or array.
     8. The list or array must be serialized to JSON and sent as a response.
-    9. The response content type must be set to `application/json`.
+    9. The response content type must be set to application/json. Note that specifying the character encoding is [unnecessary for this content type](http://www.ietf.org/rfc/rfc7159.txt).
     10. The response headers must include either `Content-Length` or `Transfer-Encoding`.
     11. The response headers must include `Server` and `Date`.
     12. Use of an in-memory cache of __World__ objects or rows by the application is not permitted.
@@ -257,7 +262,7 @@ The following requirements apply to all test types below.
     12. For raw tests (that is, tests without an ORM), each updated row must receive a unique new `randomNumber` value. It is not acceptable to change the `randomNumber` value of all rows to the same random number using an `UPDATE ... WHERE id IN (...)` clause.
     13. Each __World__ object must be added to a list or array.
     14. The list or array must be serialized to JSON and sent as a response.
-    15. The response content type must be set to `application/json`.
+    15. The response content type must be set to `application/json`. Note that specifying the character encoding is [unnecessary for this content type](http://www.ietf.org/rfc/rfc7159.txt).
     16. The response headers must include either `Content-Length` or `Transfer-Encoding`.
     17. The response headers must include `Server` and `Date`.
     18. Use of an in-memory cache of __World__ objects or rows by the application is not permitted.
