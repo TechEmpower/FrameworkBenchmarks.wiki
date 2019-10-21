@@ -80,7 +80,7 @@ The following requirements apply to all test types below.
 
     In addition to the requirements listed below, please note the [general requirements](#general-test-requirements) that apply to all implemented tests.
 
-    1. For every request, a single row from a __World__ table must be retrieved from a database table.
+    1. For every request, a single row from a __World__ table must be retrieved from a database table. It is not acceptable to read just the __randomNumber__.
     2. The recommended URI is __/db__.
     3. The schema for __World__ is __id__ (int, primary key) and __randomNumber__ (int), except for MongoDB, wherein the identity column is <strong>_id</strong>, with the leading underscore. For redis, use `GET "world:$id"` to fetch the value.
     4. The __World__ table is known to contain 10,000 rows.
