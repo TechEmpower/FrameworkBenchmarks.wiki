@@ -50,6 +50,7 @@ In an effort to keep the issues from becoming too cluttered, the following is a 
 ## Languages
 * [R](https://www.r-project.org/)
 * C# ([.NET Core Runtime](https://github.com/dotnet/cli))
+* [Julia](https://julialang.org/)
 
 ## Databases
 
