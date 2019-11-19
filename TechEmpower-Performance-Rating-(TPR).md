@@ -90,7 +90,7 @@ We have the following goals for scoring hardware performance:
 * Fairly easy to reproduce by hand.
 * Emphasize some tests, de-emphasize others.  Specifically, we want to boost the importance of Fortunes and Updates while decreasing the importance of Single-Query, Multi-Query, and Plaintext.  Single-Query and Multi-Query are very similar and without reducing their importance somewhat, the performance of database querying alone would drive a large portion of the score.  Plaintext is reduced in performance because it's the least "real-world" among our test types.
 
-Note these goals come from both the needs of TPR hardware scoring and [composite scoring](Composite_Scores) for frameworks.
+Note these goals come from both the needs of TPR hardware scoring and [composite scoring](Composite-Scoring-For-Frameworks) for frameworks.
 
 ## Semi-fixed test type biases
 As a result of the goals above, we are tentatively considering the following bias coefficients per test type:
