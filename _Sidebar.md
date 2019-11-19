@@ -30,3 +30,4 @@
  - Work in progress
    - [TechEmpower Performance Rating (TPR)](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/TechEmpower-Performance-Rating-(TPR))
    - [Composite Scoring for Frameworks](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Composite-Scoring-for-Frameworks)
+   - [Verified Tag](Verified-Tag)
