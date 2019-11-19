@@ -27,3 +27,6 @@
    - [Suggested Frameworks, Languages, and Features](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Suggested-Frameworks-Languages-and-Features)
    - [Join the Conversation](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Support-Connect)
    - [FAQ](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Support-FAQ)
+ - Work in progress
+   - [TechEmpower Performance Rating (TPR)](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/TechEmpower-Performance-Rating-(TPR))
+   - [Composite Scoring for Frameworks](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Composite-Scoring-for-Frameworks)
