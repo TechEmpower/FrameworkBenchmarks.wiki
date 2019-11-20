@@ -1,6 +1,8 @@
 # Simulating Production Environments
 
-For this project, we aimed to configure every framework according to the best practices for production deployments gleaned from documentation and popular community opinion. The goal is approximating a sensible production deployment as accurately as possible. We also want this project to be as transparent as possible, which is why we have posted our test suites on [GitHub](https://github.com/TechEmpower/FrameworkBenchmarks/).
+For this project, we aim for each framework to be configured according to its best practices for *production deployments*.  Because the specifics vary by framework, we especially appreciate review from maintainers of each framework to confirm that the implementation(s) we have are indeed compliant with best practices.
+
+The goal is to approximate and measure a sensible production-like deployment of each framework.
 
 # Environment Details
 
@@ -19,7 +21,7 @@ For language and framework specific details, view their README within their resp
   * 32GB RAM
   * CentOS 7 kernel 3.10.0-957.21.2.el7.x86_64
   
-_Note: Hardware details used for the various rounds can be found on the [results website](https://www.techempower.com/benchmarks/#section=environment&hw=ph&test=fortune)_
+_Note: Hardware details used for the various rounds can be found on the [results website](https://www.techempower.com/benchmarks/#section=environment&hw=ph&test=fortune)_.
 
 ### Azure
 
