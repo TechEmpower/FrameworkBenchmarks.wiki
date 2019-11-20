@@ -9,7 +9,7 @@
 |implementation|Sometimes called "test implementations," these are the bodies of code and configurations created to test permutations according to the requirements. These are frequently contributed by the developer community. Basically, together with the toolset, test implementations are the meat of this project.|
 |toolset|A set of Python scripts that run our tests.|
 |run|An execution of the benchmark toolset across the suite of test implementations, either in full or in part, in order to capture results for any purpose.|
-|preview|A capture of data from a run used by project participants to sanity-check prior to an official round.|
+|preview|As a result of [continuous benchmarking](https://tfb-status.techempower.com/), we no longer use hand-crafted previews prior to official rounds. But historically, a preview was a capture of data from a run used by project participants to sanity-check prior to an official round.|
 |round|A posting of "official" results on this web site. This is mostly for ease of consumption by readers and good-spirited and healthy competitive bragging rights. For in-depth analysis, we encourage you to examine the source code and run the tests on your own hardware.|
 
 # Server Roles
@@ -19,13 +19,12 @@ When running the benchmark suite, we use three server roles.  These roles can be
 The full benchmark requires at least three server roles:
 
 * `app server`: The server that hosts each framework during a run, inclusive of web servers where applicable.
-* `load server`: The server that generates client load during a run. Also known as the `client` or `client machine`.
+* `load server`: The server that generates client load during a run. Also known as the `client`, `client machine`, or `load generator`.
 * `database server`: The server that runs the databases used during a run. Also known as the `DB server`.
 
 This codebase (`TechEmpower/FrameworkBenchmarks` aka `TFB`) must be run on 
 the `app server`. The codebase contains a number of `framework directories`, each 
-of which contains one or more `framework test implementations`. While our current setup has 
-many directories, we are working to consolidate related code into fewer directories with more tests per directory.
+of which contains one or more `framework test implementations`.
 
 When run, `TFB` will: 
 
