@@ -51,12 +51,12 @@ We seek community input on selecting frameworks for TPR.  But a tentative list i
 * ASP.NET Core / C#
 * Django / Python
 * Express / JavaScript
+* Laravel / PHP
 * Phoenix / Elixir
 * Rails / Ruby
 * Spring / Java/JVM
 * ?? / C++ or C
 * ?? / Go
-* ?? / PHP
 * ?? / Rust
 
 ### Framework or permutation
