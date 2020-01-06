@@ -6,6 +6,8 @@ website for comparison.
 
 You can also find the results of our continuous benchmarking updated live at [tfb-status.techempower.com](https://tfb-status.techempower.com). 
 
+Logs for for rounds are kept on [tfb-logs.techempower.com](https://tfb-logs.techempower.com)
+
 # FAQ
 
 __1. What is the purpose of the column named "Errors" on the results 
