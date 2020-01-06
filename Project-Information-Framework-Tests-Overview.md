@@ -143,7 +143,7 @@ The following requirements apply to all test types below.
     14. gzip compression is not permitted.
     15. Server support for HTTP Keep-Alive is strongly encouraged but not required.
     16. If HTTP Keep-Alive is enabled, no maximum Keep-Alive timeout is specified by this test.
-    17. The request handler will be exercised at 256 concurrency only.
+    17. The request handler will be exercised at 512 concurrency only.
     18. The request handler will be exercised with query counts of 1, 5, 10, 15, and 20.
     19. The request handler will be exercised using GET requests.
 
