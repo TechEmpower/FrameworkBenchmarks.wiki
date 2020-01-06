@@ -6,7 +6,7 @@ website for comparison.
 
 You can also find the results of our continuous benchmarking updated live at [tfb-status.techempower.com](https://tfb-status.techempower.com). 
 
-Logs for for rounds are kept on [tfb-logs.techempower.com](https://tfb-logs.techempower.com)
+Logs for rounds are kept on [tfb-logs.techempower.com](https://tfb-logs.techempower.com)
 
 # FAQ
 
