@@ -14,6 +14,7 @@ In an effort to keep the issues from becoming too cluttered, the following is a 
 
 ### CSharp
 * [Akka.NET](https://github.com/akkadotnet/akka.net/)
+* [Pistache](https://github.com/oktal/pistache)
 
 ### Elixir
 * [Sugar](https://sugar-framework.github.io/)
