@@ -19,7 +19,7 @@ For language and framework specific details, view their README within their resp
   
   * 28 HT Cores Intel(R) Xeon(R) Gold 5120 CPU @ 2.20GHz
   * 32GB RAM
-  * CentOS 7 kernel 3.10.0-957.21.2.el7.x86_64
+  * Ubuntu 18.04.3 4.15.0-88-generic #88-Ubuntu
   
 _Note: Hardware details used for the various rounds can be found on the [results website](https://www.techempower.com/benchmarks/#section=environment&hw=ph&test=fortune)_.
 
