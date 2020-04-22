@@ -39,3 +39,21 @@ _More information coming soon..._
 
 ## Load simulator
 * [Wrk](https://github.com/wg/wrk)
+
+## Historical Environments
+
+### _Cloud Environments_
+
+#### AWS (rounds 1 through 12)
+Amazon EC2 c3.large instances (2 vCPU each); switched gigabit Ethernet (m1.large was used through Round 9).
+
+### _Physical Environments_
+
+#### ServerCentral (rounds 13 through 15)
+Dell R910 (4x 10-Core Intel Xeon E7-4850 CPUs) application server; Dell R710 (2x 4-Core Intel Xeon E5520 CPUs) database server; switched 10-gigabit Ethernet. Provided by ServerCentral.
+
+#### Peak (rounds 9 through 12)
+Dell R720xd dual Intel Xeon E5-2660 v2 (40 HT cores) with 32 GB memory; database servers equipped with SSDs in RAID; switched 10-gigabit Ethernet. Provided by Peak Hosting.
+
+#### i7 (rounds 1 through 8)
+In-house Intel Sandy Bridge Core i7-2600K workstations with 8 GB memory (early 2011 vintage); database server equipped with Samsung 840 Pro SSD; switched gigabit Ethernet.
