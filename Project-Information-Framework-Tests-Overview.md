@@ -335,11 +335,9 @@ The following requirements apply to all test types below.
         
         Hello, World!
 
-7. ## Caching (Work in progress)
+7. ## Caching
 
     The __Caching__ test exercises the preferred in-memory or separate-process caching technology for the platform or framework.  For implementation simplicity, the requirements are very similar to the multiple database-query test [Test #3](#multiple-database-queries), but use a separate database table.  The requirements are quite generous, affording each framework fairly broad freedom to meet the requirements in the manner that best represents the canonical non-distributed caching approach for the framework.  (Note: a distributed caching test type could be added later.)
-    
-    This test type is a work-in-progress and may evolve in ways that break implementations.  Early implementations are acceptable but not yet encouraged.
 
     ### Requirements
 
