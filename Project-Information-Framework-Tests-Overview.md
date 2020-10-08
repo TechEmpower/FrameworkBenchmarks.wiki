@@ -131,7 +131,7 @@ The following requirements apply to all test types below.
     2. The recommended URI is __/queries__. _Note: Whether there is an actual request parameter named `queries` is not important. The url should best reflect the practices of the particular framework. So, both "/queries?queries=" and "/queries/" are valid paths._
     3. The `queries` parameter must be bounded to between 1 and 500. If the parameter is missing, is not an integer, or is an integer less than 1, the value should be interpreted as 1; if greater than 500, the value should be interpreted as __500__.
     4. The request handler must retrieve a set of __World__ objects, equal in count to the `queries` parameter, from the __World__ database table.
-    5. Each row must be selected randomly in the same fashion as the single database query test (Test #2 above).
+    5. Each row must be selected randomly in the same fashion as the single database query test (Test #2 above). This includes that it is not acceptable to read just the `randomNumber` field.
     6. This test is designed to exercise multiple queries with each resulting row selected individually. It is not acceptable to execute multiple SELECTs within a single complex query. It is not acceptable to retrieve all required rows using a `SELECT ... WHERE id IN (...)` clause. However, note General Requirement #7 which permits pipelining of network traffic between the application and database.
     7. Each __World__ object must be added to a list or array.
     8. The list or array must be serialized to JSON and sent as a response.
@@ -252,7 +252,7 @@ The following requirements apply to all test types below.
     2. For every request, an integer `query` string parameter named queries must be retrieved from the request. The parameter specifies the number of rows to fetch and update in preparing the HTTP response (see below).
     3. The `queries` parameter must be bounded to between 1 and 500. If the parameter is missing, is not an integer, or is an integer less than __1__, the value should be interpreted as 1; if greater than 500, the value should be interpreted as __500__.
     4. The request handler must retrieve a set of __World__ objects, equal in count to the `queries` parameter, from the __World__ database table.
-    5. Each row must be selected randomly using one query in the same fashion as the single database query test (Test #2 above). As with the read-only multiple-query test type (#3 above), use of `IN` clauses or similar means to consolidate multiple queries into one operation is not permitted.  Similarly, use of a batch or multiple SELECTs within a single statement are not permitted.
+    5. Each row must be selected randomly using one query in the same fashion as the single database query test (Test #2 above). This includes that it is not acceptable to read just the `randomNumber` field. As with the read-only multiple-query test type (#3 above), use of `IN` clauses or similar means to consolidate multiple queries into one operation is not permitted.  Similarly, use of a batch or multiple SELECTs within a single statement are not permitted.
     6. At least the `randomNumber` field must be read from the database result set.
     7. Each __World__ object must have its `randomNumber` field updated to a new random integer between 1 and 10000.
     8. Each __World__ object must be persisted to the database with its new `randomNumber` value.
