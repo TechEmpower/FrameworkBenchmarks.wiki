@@ -71,6 +71,6 @@ No setup is needed to enable GitHub Actions in your fork, and it is highly valua
 
 #### Important Notes About GitHub Actions
 
-If you make changes to configuration files, or files outside your framework directory, GitHub Actions will run tests on all existing frameworks. For this reason, it may appear that your tests have failed. Be sure to check your GitHub Actions *workflow* by clicking on the checkmark or red 'X' to dig into your specific test/language.
+If you make changes to configuration files, or files outside the `frameworks` directory, GitHub Actions will run tests on all existing frameworks. For this reason, it may appear that your tests have failed. Be sure to check your GitHub Actions *workflow* by clicking on the checkmark or red 'X' to dig into your specific test/language.
 
 Be sure to keep your Pull Request branch up-to-date with the target branch, otherwise our diffing tool may detect additional changes causing unwanted tests to run.

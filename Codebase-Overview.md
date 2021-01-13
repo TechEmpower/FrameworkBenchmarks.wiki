@@ -3,6 +3,8 @@
 Here are the relevant pieces of TFB's file structure:
 
 * .github/
+    * workflows/
+        * [build.yml](#buildyml)
     * PULL_REQUEST_TEMPLATE.md
 * [deployment/](#deployment)
     * vagrant-development/
@@ -27,10 +29,14 @@ Here are the relevant pieces of TFB's file structure:
     * [continuous/](#continuous)
     * [databases/](#databases)
     * [scaffolding/](#scaffolding)
-    * [travis/](#travis)
+    * [github_actions/](#github_actions)
     * [utils/](#utils)
     * wrk/
-* [.travis.yml](#travisyml)
+
+### build.yml
+
+Provides GitHub Actions with the relevant information to test TFB. See the
+[GitHub Actions](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-GitHub-Actions) section for more information.
 
 ### deployment/
 
@@ -132,19 +138,13 @@ This directory contains the configuration and dockerfiles for the databases we s
 
 This directory contains a script for quickly bootstrapping a new framework test.
 
-#### travis/
+#### github_actions/
 
-This directory is specifically for travis scripts.
+This directory is specifically for the diffing tool used by GitHub Actions.
 
 #### utils/
 
 This directory contains a set of helper utilities used by our benchmarking tool.
-
-### .travis.yml
-
-Provides Travis-CI with the relevant information to test TFB. See the 
-[Travis-CI](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Project-Information-Travis-CI) section for more information.
-
 
 # Contents
 

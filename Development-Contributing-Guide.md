@@ -13,14 +13,13 @@ to ping expert users to verify that the change is appropriate (a basic introduct
 to someone with the appropriate credentials is also a plus). If you're an expert 
 that is willing to be pinged occasionally, please add yourself to the appropriate test or
 language README file. 
-* __Use a personal Travis-CI account__: This one is mainly for your own sanity. Our 
-[main Travis-CI](https://travis-ci.org/TechEmpower/FrameworkBenchmarks) can occasionally
-become clogged with so many pull requests that it takes a day to finish all the 
-builds. If you create a fork and enable Travis-CI.org, you will get your own 
-build queue. This means 1) only your commits/branches are being verified, so there is 
-no delay waiting for an unrelated pull request, and 2) you can cancel unneeded items. 
-This does not affect our own Travis-CI setup at all--any commits added to a pull
-request will be verifed as normal. 
+* __Use your personal GitHub Actions queue__: This one is mainly for your own sanity. Our 
+[main GitHub Actions queue](https://github.com/TechEmpower/FrameworkBenchmarks/actions?query=workflow%3Abuild) 
+can occasionally become clogged with so many pull requests that it takes a day to finish all the 
+builds. If you create a fork, you will get your own build queue. This means 1) only your 
+commits/branches are being verified, so there is no delay waiting for an unrelated pull request,
+and 2) you can cancel unneeded items. This does not affect our own GitHub Actions setup at all--any
+commits added to a pull request will be verifed as normal. 
 * __Read the README__: We know that's cliche. However, our toolset drags in a lot of 
 different concepts and frameworks, and it can really help to read the documentation and 
 READMEs, such as this one, the ones inside specific language directories, and the
@@ -28,9 +27,8 @@ ones inside specific framework directories.
 * __Related Source Code Only__: Don't include files that aren't required for the benchmarks.
 This may include functional tests, scripts that aren't related, unused boilerplate, or local
 development configs unrelated to TFB's environments.
-* __Use Docker__: We recommend that you use Docker instead of a
-virtual machine. This is even better than relying on the Travis-CI verification, 
-and you are strongly encouraged to use this. See the 
+* __Use Docker__: We recommend that you use Docker instead of a virtual machine. This is even
+better than relying on the GitHub Actions verification, and you are strongly encouraged to use this. See the 
 [installation guide](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-Installation-Guide) for specifics. Our [Vagrant scripts](https://github.com/TechEmpower/FrameworkBenchmarks/wiki/Development-Installation-Guide#quick-start-guide-vagrant) can set up a VM for you
 if Docker is not an option.
 

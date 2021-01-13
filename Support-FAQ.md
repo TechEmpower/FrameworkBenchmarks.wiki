@@ -15,5 +15,5 @@ This section is for helpful discussions from our GitHub, Google Group, etc. If y
 * [Understanding unexpected benchmark results (specifically for ASP.NET)](https://github.com/TechEmpower/FrameworkBenchmarks/issues/362)
 * [Concurrency levels for the benchmark tests](https://github.com/TechEmpower/FrameworkBenchmarks/issues/49)
 * [Explanation of the directory structure](https://github.com/TechEmpower/FrameworkBenchmarks/issues/448)
-* [Ideas about decreasing repo size and increasing Travis speed](https://github.com/TechEmpower/FrameworkBenchmarks/issues/1554)
+* [Ideas about decreasing repo size and increasing CI speed](https://github.com/TechEmpower/FrameworkBenchmarks/issues/1554)
 * [Nancy.Hosting.Event2.dll explanation](https://github.com/TechEmpower/FrameworkBenchmarks/issues/877)
