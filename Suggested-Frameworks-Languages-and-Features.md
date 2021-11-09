@@ -35,6 +35,9 @@ In an effort to keep the issues from becoming too cluttered, the following is a 
 ### Java
 * [Stripes](https://github.com/StripesFramework/stripes)
 
+### Julia
+* [Genie](https://github.com/GenieFramework/Genie.jl)
+
 ### PHP
 * [Aura](http://auraphp.com/)
 * [PHP-PM](https://github.com/php-pm/php-pm)
