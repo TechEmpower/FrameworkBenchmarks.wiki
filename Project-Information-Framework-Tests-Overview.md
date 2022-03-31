@@ -344,7 +344,7 @@ The following requirements apply to all test types below.
     In addition to the requirements listed below, please note the [general requirements](#general-test-requirements) that apply to all implemented tests.  Also see [Test #3](#multiple-database-queries) since this test type mimics that quite closely, and has identical inputs and outputs from the perspective of the HTTP client.
 
     1. For every request, an integer query string parameter named `count` must be retrieved from the request. The parameter specifies the number of cached objects to retrieve in preparing the HTTP response (see below).
-    2. The recommended URI is __/cached-worlds__. _Note: Whether there is an actual request parameter named `count` is not important. The url should best reflect the practices of the particular framework. So, both "/cached-worlds?count=" and "/cached-worlds/" are valid paths._
+    2. The recommended URI is __/cached-queries__. _Note: Whether there is an actual request parameter named `count` is not important. The url should best reflect the practices of the particular framework. So, both "/cached-queries?count=" and "/cached-queries/" are valid paths._
     3. The `count` parameter must be bounded to between 1 and 500. If the parameter is missing, is not an integer, or is an integer less than 1, the value should be interpreted as 1; if greater than 500, the value should be interpreted as __500__.
     4. The request handler must retrieve a set of __CachedWorld__ objects, equal in count to the `count` parameter, from the __CachedWorld__ database table.  Note that the __CachedWorld__ database table uses a schema idential to the __World__ table used for [Test #3](#multiple-database-queries) but is distinct to avoid confusion.
     5. Each object must be selected randomly from the available pool of __CachedWorld__ objects.  As with [Test #2](#single-database-query), it is acceptable for implementations to leverage the knowledge that the identities of these objects span from 1 to 10,000.
@@ -370,7 +370,7 @@ The following requirements apply to all test types below.
 
     ### Example request
 
-        GET /cached-worlds?count=10 HTTP/1.1
+        GET /cached-queries?count=10 HTTP/1.1
         Host: server
         User-Agent: Mozilla/5.0 (X11; Linux x86_64) Gecko/20130501 Firefox/30.0 AppleWebKit/600.00 Chrome/30.0.0000.0 Trident/10.0 Safari/600.00
         Cookie: uid=12345678901234567890; __utma=1.1234567890.1234567890.1234567890.1234567890.12; wd=2560x1600
