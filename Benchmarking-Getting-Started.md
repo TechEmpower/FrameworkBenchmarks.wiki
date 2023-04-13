@@ -20,13 +20,13 @@ __Required Host Roles__
 
 * App (aka web framework) Server
     * Runs the web framework containers
-    * Operating system: `Ubuntu Server 16.04 LTS 64-bit`
+    * Operating system: `Ubuntu Server 22.04 LTS 64-bit`
 * Database Server
     * Runs database containers (e.g. `MySQL`, `PostgreSQL`, `MongoDB`, etc).
-    * Operating system: `Ubuntu Server 16.04 LTS 64-bit`
+    * Operating system: `Ubuntu Server 22.04 LTS 64-bit`
 * Client (aka load generation) Server
     * Runs the benchmark client container
-    * Operating system: `Ubuntu Server 16.04 LTS 64-bit`
+    * Operating system: `Ubuntu Server 22.04 LTS 64-bit`
 
 ## Manual Deployment
 
@@ -50,10 +50,17 @@ Let us assume make some assumptions for the example:
 3. Your Database machine has the IP `10.0.0.2`
 4. Your Client machine has the IP `10.0.0.3`
 
+You can build the techempower/tfb by running:
+
+```
+docker build --build-arg GROUP_ID=$(id -g) --build-arg USER_ID=$(id -u) -t techempower/tfb .
+```
+
 The following command, given the prerequisites here, would run a benchmark for all the tests in the codebase.
 
 ```
 docker run \
+  -e USER_ID=$(id -u) \
   --network=host \
   --mount type=bind,source=/home/techempower/FrameworkBenchmarks,target=/FrameworkBenchmarks \
   techempower/tfb \
