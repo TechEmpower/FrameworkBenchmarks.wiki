@@ -23,6 +23,14 @@ For language and framework specific details, view their README within their resp
   
 _Note: Hardware details used for the various rounds can be found on the [results website](https://www.techempower.com/benchmarks/#section=environment&hw=ph&test=fortune)_.
 
+The sysctl was edited with the following values:
+
+```
+net.ipv4.tcp_max_syn_backlog = 65535
+net.core.somaxconn = 65535
+net.ipv4.tcp_tw_reuse = 1
+```
+
 ### Azure
 
   * `BENCHMARK_ENV=Azure`
