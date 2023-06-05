@@ -29,6 +29,7 @@ The sysctl was edited with the following values:
 net.ipv4.tcp_max_syn_backlog = 65535
 net.core.somaxconn = 65535
 net.ipv4.tcp_tw_reuse = 1
+vm.max_map_count = 1048576
 ```
 
 ### Azure
