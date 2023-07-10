@@ -18,6 +18,7 @@ There are two different tests listed for the `Compojure` framework.
 
     {
       "framework": "compojure",
+      "maintainers": ["somegithubuser"],
       "tests": [{
         "default": {
           "json_url": "/compojure/json",
@@ -69,6 +70,7 @@ There are two different tests listed for the `Compojure` framework.
 * `framework:` Specifies the framework name, which is used when the tests are run and within TFB. 
 This allows you to call the default test with `tfb --mode verify --test compojure`, 
 or call the other test with `tfb --mode verify --test compojure-raw`.
+* `maintainers:` A list of GitHub users that should be pinged when PR's are opened that edit any of the files in that framework directory.
 * `tests:` A list of tests that can be run for this framework. In many cases, this contains
 a single element for the "default" test, but additional tests can be specified.  Each test
 name must be unique when concatenated with the framework name. Each test will be run separately in our
