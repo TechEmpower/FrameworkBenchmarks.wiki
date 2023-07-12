@@ -28,6 +28,7 @@ There are two different tests listed for the `Compojure` framework.
           "fortune_url": "/compojure/fortunes",
           "plaintext_url": "/compojure/plaintext",
           "port": 8080,
+          "debug_port": 8081,
           "approach": "Realistic",
           "classification": "Micro",
           "database": "MySQL",
@@ -84,7 +85,8 @@ Rounds, so it is to your benefit to provide multiple variations in case one work
   * `fortune_url (optional):` the URI to the fortunes test, typically `/fortune`
   * `update_url (optional):` the URI to the updates test, setup in a manner similar to `query_url` described above.
   * `plaintext_url (optional):` the URI of the plaintext test, typically `/plaintext`
-  * `port (optional):` The port the server will be listening on, typically `8080`
+  * `port:` The port the server will be listening on, typically `8080`
+  * `debug_port (optional):` The port the server will be listening on if started with the `--debug` option. Will default to `port` if not supplied. 
   * `approach (metadata):` `Realistic` or `Stripped`
   * `classification (metadata):` `Fullstack`, `Micro`, or `Platform`
   * `database (metadata):` `MySQL`, `Postgres`, `MongoDB`, `Cassandra`, `Elasticsearch`, `Redis`, `SQLite`, `SQLServer`, or `None`
