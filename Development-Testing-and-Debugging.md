@@ -36,6 +36,9 @@ $ tfb --test beego --type json
 $ tfb --test beego --type db
 $ tfb --test beego --type fortune
 
+# Additional options to allow for greater control while developing. `--extra-docker-runtime-args` will pass additional arguments to the test container
+$ tfb --test spring --test-container-memory 1G --extra-docker-runtime-args cpu_period:10000 cpu_quota:50000
+
 ```
 _Note: The `results` directory must be removed after each test has been run 
 in order to run the test again._
